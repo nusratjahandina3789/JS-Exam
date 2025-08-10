@@ -1,0 +1,381 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #ffffff;
+    font-family: "Playwrite AU NSW", cursive;
+}
+
+.todobox {
+    background: #97e8fc;
+    text-align: center;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 100px auto;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.todobox h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(15, 13, 13);
+    margin-bottom: 20px;
+}
+
+.todobox .todocontent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.todobox .todocontent #todoInput {
+    background: rgba(255, 255, 255, 0.3);
+    color: #120f0f;
+    border: 2px solid #0e0d0d;
+    border-radius: 5px;
+    padding: 10px 15px;
+    width: 70%;
+    font-family: inherit;
+}
+
+.todobox .todocontent #todoInput::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.todobox .todocontent #todoButton {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgb(11, 9, 9);
+    background: #64e647;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.todobox #error {
+    font-size: 14px;
+    font-weight: 500;
+    color: #060a06;
+    min-height: 20px;
+    margin-bottom: 10px;
+}
+
+.todobox #ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.todobox #ul li {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    margin: 5px 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.todobox #ul li:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.todobox #ul li input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.todobox #ul li .task-text {
+    flex-grow: 1;
+    color: rgb(15, 13, 13);
+}
+
+.todobox #ul li .delete-btn {
+    color: rgb(22, 13, 13);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+
+.todobox #ul li.completed .task-text {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.todobox .todocontrols {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.todocontrols button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+
+#clearAllBtn {
+    background: #fd3902;
+    color: rgb(7, 5, 5);
+}
+
+#clearAllBtn:hover {
+    background: #e03200;
+}
+
+#deleteSelectedBtn {
+    background: #f4af4e;
+    color: rgb(9, 7, 7);
+}
+
+#deleteSelectedBtn:hover {
+    background: #e09e3d;
+}
+
+/* Number Guessing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    text-align: center;
+    margin: 210px 0;
+}
+
+.box h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.usernameInput {
+    padding: 15px 200px 15px 12px;
+    border: 1px solid #D9D9D9;
+    border-radius: 79px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    margin: 18px 0;
+}
+
+.usernameInput .placeholder {
+    color: #D9D9D9;
+}
+
+.startBtn {
+    padding: 7px 30px 7px 30px;
+    background: #7041D3;
+    border: none;
+    border-radius: 53px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.userErr {
+    margin-top: 5px;
+    color: red;
+}
+.playerOneBox {
+    text-align: center;
+    margin: 210px 0;
+    display: none;
+}
+
+.playerOneHeading {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerOneInput {
+    padding: 15px 15px 15px 12px;
+    width: 400px;
+    border: 1px solid #D9D9D9;
+    border-radius: 79px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    margin: 18px 0;
+}
+
+.playerOneInput .placeholder {
+    color: #D9D9D9;
+}
+
+.playerOneBtn {
+    padding: 7px 30px 7px 30px;
+    background: #7041D3;
+    border: none;
+    border-radius: 53px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.playerOneErr button {
+    padding: 4px 50px;
+    border: none;
+    background: #CC3030;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #FFFFFF;
+}
+
+.playerTwoBoxName {
+    text-align: center;
+    margin: 210px 0;
+    display: none;
+}
+
+.playerTwoNameHeading {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerTwoNameInput {
+    padding: 15px 150px 15px 12px;
+    border: 1px solid #D9D9D9;
+    border-radius: 79px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    margin: 18px 0;
+}
+
+.playerTwoNameInput .placeholder {
+    color: #D9D9D9;
+}
+
+.playerTwoNameBtn {
+    padding: 7px 30px 7px 30px;
+    background: #7041D3;
+    border: none;
+    border-radius: 53px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.playerTwoNameErr {
+    margin-top: 5px;
+    color: red;
+}
+
+.playerTwoBox {
+    text-align: center;
+    margin: 210px 0;
+    display: none;
+}
+
+.playerTwoHeading {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerTwoChance {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerTwoInput {
+    padding: 15px 15px 15px 12px;
+    width: 400px;
+    border: 1px solid #D9D9D9;
+    border-radius: 79px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    margin: 18px 0;
+}
+
+.playerTwoInput .placeholder {
+    color: #D9D9D9;
+}
+
+.playerTwoBtn {
+    padding: 7px 30px 7px 30px;
+    background: #7041D3;
+    border: none;
+    border-radius: 53px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.playerTwoWin {
+    text-align: center;
+    margin: 250px 0;
+    display: none;
+}
+
+.playerTwoWin h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerTwoWin h4 {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerOneWin {
+    text-align: center;
+    margin: 250px 0;
+    display: none;
+}
+
+.playerOneWin h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.playerOneWin h4 {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+}

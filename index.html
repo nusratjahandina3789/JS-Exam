@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS Exam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active, .accordion:hover {
+  background-color: #ccc; 
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+  overflow: hidden;
+}
+</style>
+</head>
+<body>
+
+<h2>Accordion</h2>
+
+<button class="accordion">Section 1</button>
+<div class="panel">
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+</div>
+
+<button class="accordion">Section 2</button>
+<div class="panel">
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+</div>
+
+<button class="accordion">Section 3</button>
+<div class="panel">
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+</div>
+
+
+    <div class="todobox">
+        <h1>ToDo List</h1>
+        <div class="todocontent">
+            <input id="todoInput" type="text">
+            <button id="todoButton">Add Todo</button>
+        </div>
+        <p id="error"></p>
+        <ul id="ul"></ul>
+        <div class="todocontrols">
+            <button id="clearAllBtn">Clear All</button>
+            <button id="deleteSelectedBtn">Delete Selected</button>
+        </div>
+    </div>
+   
+
+       <div class="box">
+        <h1 class="usernameHeading">Wanna Play game?</h1>
+        <input class="usernameInput" type="text" placeholder="What is your name"><br>
+        <button class="startBtn">Start Game</button>
+        <div class="userErr"></div>
+    </div>
+    <div class="playerOneBox">
+        <h1 class="playerOneHeading">Player - 1 <span class="name"></span></h1>
+        <input class="playerOneInput" type="number" placeholder="Give a number"><br>
+        <button class="playerOneBtn">Let’s play</button>
+        <div class="playerOneErr"></div>
+    </div>
+    <div class="playerTwoBoxName">
+        <h1 class="playerTwoNameHeading">Player - 2 </h1>
+        <input class="playerTwoNameInput" type="text" placeholder="What is your name"><br>
+        <button class="playerTwoNameBtn">Name</button>
+        <div class="playerTwoNameErr"></div>
+    </div>
+    <div class="playerTwoBox">
+        <h1 class="playerTwoHeading">Player - 2 <span class="playerTwoName"></span></h1>
+        <h4 class="playerTwoChance">Chance: <span class="chance"></span></h4>
+        <input class="playerTwoInput" type="number" placeholder="Guess the number"><br>
+        <button class="playerTwoBtn">Guess</button>
+    </div>
+    <div class="playerTwoWin">
+        <h1>You are Win</h1>
+        <h4>Game Over</h4>
+    </div>
+    <div class="playerOneWin">
+        <h1>Player - 1 Win</h1>
+        <h4>Game Over</h4>
+    </div>
+<script src = "script.js"></script>
+</body>
+</html> 
+
